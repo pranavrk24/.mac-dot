@@ -55,6 +55,8 @@ cask "font-jetbrains-mono"
 cask "font-maple-mono-nf"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# Keyboard customiser
+cask "karabiner-elements"
 # Open-source software for live streaming and screen recording
 cask "obs"
 # System monitor for the menu bar

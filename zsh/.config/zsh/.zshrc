@@ -127,6 +127,10 @@ alias cd="z"
 # vim for neovim
 alias vim="nvim"
 
+# Zig programming
+alias zbr="zig build run"
+alias zbr="zig build test"
+
 ##### Exports #####
 export EDITOR=nvim
 
@@ -139,6 +143,8 @@ export PATH="/usr/local/go/bin:$PATH"
 export PATH="$PATH:$(go env GOPATH)/bin"
 
 export PATH="$PATH:${HOME}/builds/zig"
+
+export PATH="$PATH:${HOME}/.local/bin/tatami"
 
 export GPG_TTY=$(tty)
 
