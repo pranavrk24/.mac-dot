@@ -51,7 +51,9 @@ brew "anomalyco/tap/opencode", trusted: true
 cask "nikitabobko/tap/aerospace", trusted: true
 # Memory training application
 cask "anki"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# Monospaced coding font with Nerd Fonts icons
 cask "font-maple-mono-nf"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
