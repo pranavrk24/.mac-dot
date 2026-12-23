@@ -5,7 +5,7 @@ window-inherit-font-size = true
 
 mouse-hide-while-typing = true
 
-theme = Kanagawabones
+# theme = Kanagawabones
 
 background-opacity = 0.90
 

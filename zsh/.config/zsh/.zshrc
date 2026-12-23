@@ -129,7 +129,7 @@ alias vim="nvim"
 
 # Zig programming
 alias zbr="zig build run"
-alias zbr="zig build test"
+alias zbt="zig build test"
 
 ##### Exports #####
 export EDITOR=nvim
