@@ -1,11 +1,3 @@
--- -- Load and configure individual LSP server settings
--- vim.lsp.config('clangd', dofile(vim.fn.stdpath 'config' .. '/lsp/clangd.lua'))
--- vim.lsp.config('gopls', dofile(vim.fn.stdpath 'config' .. '/lsp/gopls.lua'))
--- vim.lsp.config('lua_ls', dofile(vim.fn.stdpath 'config' .. '/lsp/lua_ls.lua'))
--- vim.lsp.config('rust_analyzer', dofile(vim.fn.stdpath 'config' .. '/lsp/rust_analyzer.lua'))
--- vim.lsp.config('ts_ls', dofile(vim.fn.stdpath 'config' .. '/lsp/ts_ls.lua'))
--- vim.lsp.config('zls', dofile(vim.fn.stdpath 'config' .. '/lsp/zls.lua'))
-
 -- Enable the configured LSP servers
 vim.lsp.enable { 'clangd', 'gopls', 'lua_ls', 'nixd', 'ols', 'pyright', 'rust_analyzer', 'ts_ls', 'zls' }
 
@@ -18,8 +10,8 @@ vim.keymap.set('n', '<C-s>', '<cmd>lua vim.lsp.buf.signature_help()<CR>', { desc
 vim.keymap.set('n', 'grn', '<cmd>lua vim.lsp.buf.rename()<CR>', { desc = 'Rename' })
 vim.keymap.set('n', 'gra', '<cmd>lua vim.lsp.buf.code_action()<CR>', { desc = 'Code action' })
 vim.keymap.set('n', '<leader>D', '<cmd>lua vim.lsp.buf.type_definition()<CR>', { desc = 'Type Definition' })
-vim.keymap.set('n', '[d', '<cmd>lua vim.diagnostic.goto_prev()<CR>', { desc = 'Prev Diagnostic' })
-vim.keymap.set('n', ']d', '<cmd>lua vim.diagnostic.goto_next()<CR>', { desc = 'Next Diagnostic' })
+vim.keymap.set('n', '[d', '<cmd>lua vim.diagnostic.jump({count=1})<CR>', { desc = 'Prev Diagnostic' })
+vim.keymap.set('n', ']d', '<cmd>lua vim.diagnostic.jump({count=-1})<CR>', { desc = 'Next Diagnostic' })
 vim.keymap.set('n', '<leader>q', '<cmd>lua vim.diagnostic.setloclist()<CR>', { desc = 'Set loclist' })
 vim.keymap.set('n', '<leader>wa', '<cmd>lua vim.lsp.buf.add_workspace_folder<CR>', { desc = 'Add workspace folder' })
 vim.keymap.set(
