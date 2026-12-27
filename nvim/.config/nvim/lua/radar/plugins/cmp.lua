@@ -69,11 +69,11 @@ return {
       sources = cmp.config.sources {
         { name = 'nvim_lsp' },
         { name = 'nvim_lua' },
-        { name = 'copilot' },
+        -- { name = 'copilot' },
         { name = 'luasnip' }, -- snippets
         { name = 'buffer' },  -- text within current buffer
         { name = 'path' },    -- file system paths
-        { name = 'crates' },
+        -- { name = 'crates' },
       },
       -- configure lspkind for vs-code like pictograms in completion menu
       formatting = {

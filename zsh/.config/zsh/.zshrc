@@ -148,3 +148,5 @@ export PATH="$PATH:${HOME}/.local/bin/tatami"
 
 export GPG_TTY=$(tty)
 
+export PATH=/opt/homebrew/opt/anyzig/bin:$PATH
+export PATH="$HOME/.local/bin:$PATH"

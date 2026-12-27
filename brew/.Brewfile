@@ -33,6 +33,8 @@ brew "mpv"
 brew "neovim"
 # Manage multiple Node.js versions
 brew "nvm"
+# Fast, disk space efficient package manager
+brew "pnpm"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)

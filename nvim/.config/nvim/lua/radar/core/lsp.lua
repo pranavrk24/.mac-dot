@@ -1,6 +1,9 @@
 -- Enable the configured LSP servers
 vim.lsp.enable { 'clangd', 'gopls', 'lua_ls', 'nixd', 'ols', 'pyright', 'rust_analyzer', 'ts_ls', 'zls' }
 
+-- Disable native LSP completion (so nvim-cmp handles everything)
+vim.lsp.handlers["textDocument/completion"] = nil
+
 vim.keymap.set('n', 'gD', '<cmd>lua vim.lsp.buf.declaration()<CR>', { desc = 'Goto Declaration' })
 -- vim.keymap.set('n', 'gd', '<cmd>lua vim.lsp.buf.definition()<CR>', { desc = 'Goto Definition' })
 vim.keymap.set('n', 'K', "<cmd>lua vim.lsp.buf.hover({border = 'rounded'})<CR>", { desc = 'Hover' })
