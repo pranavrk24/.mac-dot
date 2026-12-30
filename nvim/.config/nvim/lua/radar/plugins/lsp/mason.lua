@@ -33,7 +33,7 @@ return {
         'rust-analyzer',
         'lua-language-server', -- lua_ls
         'clangd',
-        'zls',
+        -- 'zls',
         -- Formatters and linters
         -- 'prettier', -- prettier formatter
         -- 'eslint_d', -- js linter

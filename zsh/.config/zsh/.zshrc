@@ -142,7 +142,8 @@ export NVM_DIR="$HOME/.nvm"
 export PATH="/usr/local/go/bin:$PATH"
 export PATH="$PATH:$(go env GOPATH)/bin"
 
-export PATH="$PATH:${HOME}/builds/zig"
+# export PATH="$PATH:${HOME}/builds/zig"
+export PATH="$PATH:${HOME}/.zls/zig-out/bin/zls"
 
 export PATH="$PATH:${HOME}/.local/bin/tatami"
 

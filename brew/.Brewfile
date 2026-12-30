@@ -35,6 +35,8 @@ brew "neovim"
 brew "nvm"
 # Fast, disk space efficient package manager
 brew "pnpm"
+# Object-relational database system
+brew "postgresql@19", restart_service: :changed, link: true
 # Cross-shell prompt for astronauts
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
@@ -47,8 +49,8 @@ brew "tre-command"
 brew "yazi"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
-# The AI coding agent built for the terminal.
-brew "anomalyco/tap/opencode", trusted: true
+# OpenCode V2 - the AI coding agent for the terminal
+brew "anomalyco/tap/opencode-v2", trusted: true
 # AeroSpace is an i3-like tiling window manager for macOS
 cask "nikitabobko/tap/aerospace", trusted: true
 # Memory training application
