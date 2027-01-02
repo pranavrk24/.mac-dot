@@ -42,9 +42,7 @@ zle -N down-line-or-beginning-search
 # Colors
 autoload -Uz colors && colors
 
-bindkey -s '^o' 'yazi^M'
-bindkey "^k" up-line-or-beginning-search # Up
-bindkey "^j" down-line-or-beginning-search # Down
+bindkey -s '^O' 'yazi^M'
 
 ##### Evals #####
 

@@ -27,6 +27,8 @@ brew "helix"
 brew "jj"
 # Simple terminal UI for git commands
 brew "lazygit"
+# Package manager for the Lua programming language
+brew "luarocks"
 # Media player based on MPlayer and mplayer2
 brew "mpv"
 # Ambitious Vim-fork focused on extensibility and agility
@@ -55,6 +57,8 @@ brew "anomalyco/tap/opencode-v2", trusted: true
 cask "nikitabobko/tap/aerospace", trusted: true
 # Memory training application
 cask "anki"
+# GNU Emacs text editor
+cask "emacs-app"
 # Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
 # Monospaced coding font with Nerd Fonts icons
